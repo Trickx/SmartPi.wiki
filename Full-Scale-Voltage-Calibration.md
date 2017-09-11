@@ -1,12 +1,5 @@
 *E = mc<sup>2</sup>*
-The full-scale voltage *V = mc<sub>FS</sub>*
-<math>
-<msub>
- <mi>V</mi>
- <mn>FS</mn>
-</msub>
-</math>
-can be computed, that is, the rms of the
+The full-scale voltage *V<sub>FS</sub>* can be computed, that is, the rms of the
 sinusoidal voltage that determines a full-scale sinusoid at the
 voltage channel ADC inputs.
 <math>
