@@ -13,4 +13,6 @@ Register VLEVEL shall be initialized by
 
 where ![](http://mathurl.com/ycfe29ed.png) is the nominal phase voltage of the meter.
 
+Note: VLEVEL is converted from float into integer by cutting the decimal points: VLEVEL Code = 846981 ≙ 0xCEC85 .
+
 [Octave Online Workspace](http://octave-online.net/?s=UiGIQxyVGbAxEmdIPAbFHfhUSwMIRlDZiDGObgdZRVWhlxze)
