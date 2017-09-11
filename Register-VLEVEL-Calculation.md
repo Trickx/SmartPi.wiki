@@ -2,11 +2,9 @@ The VLEVEL register is used in the algorithm that computes the fundamental activ
 
 The full-scale voltage *V<sub>FS</sub>* can be computed, that is, the rms of the
 sinusoidal voltage that determines a full-scale sinusoid at the voltage channel ADC inputs.
-<center>
 
 ![](http://mathurl.com/yd8bapue.png)
 
-</center>
 where ![](http://mathurl.com/ybtcwos7.png) and ![](http://mathurl.com/y8jxoeth.png) are the resistor divider components, and 0.5V is the maximum allowed voltage at ADC inputs.
 
 [Octave Online Workspace](http://octave-online.net/?s=UiGIQxyVGbAxEmdIPAbFHfhUSwMIRlDZiDGObgdZRVWhlxze)
