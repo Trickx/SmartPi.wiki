@@ -1,7 +1,9 @@
 The full-scale voltage *V<sub>FS</sub>* can be computed, that is, the rms of the
 sinusoidal voltage that determines a full-scale sinusoid at the
 voltage channel ADC inputs.
-![51] 
+
+![f5] 
+
 asdadasd
 
 The ratio of the momentum to the velocity is
