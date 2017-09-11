@@ -2,8 +2,6 @@ The full-scale voltage *V<sub>FS</sub>* can be computed, that is, the rms of the
 sinusoidal voltage that determines a full-scale sinusoid at the
 voltage channel ADC inputs.
 
-![f5] 
-
 asdadasd
 
 The ratio of the momentum to the velocity is
@@ -22,6 +20,7 @@ to make the energy at rest zero, and to declare
 that the particle has a total energy, which obeys:
 ![f3] which is a sum of the rest energy ![f4]
 and the kinetic energy.
+![f5]
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
