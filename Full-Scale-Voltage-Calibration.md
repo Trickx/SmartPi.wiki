@@ -1,9 +1,4 @@
-Welcome to the SmartPi wiki!
-$$
-\begin{align}
-\nabla
-\end{align}
-$$
+*E = mc<sup>2</sup>*
 The full-scale voltage
 <math>
 <msub>
