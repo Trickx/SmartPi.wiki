@@ -1,5 +1,9 @@
 Welcome to the SmartPi wiki!
-
+$$
+\begin{align}
+\nabla
+\end{align}
+$$
 The full-scale voltage
 <math>
 <msub>
