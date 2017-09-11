@@ -6,6 +6,6 @@ voltage channel ADC inputs.
 
 ![](http://mathurl.com/yd8bapue.png)
 
-where *R<sub>3</sub>=4x280KOHM*
+where ![](http://mathurl.com/ybtcwos7.png) and ![](http://mathurl.com/y8jxoeth.png) are the resistor divider components, and 0.5V is the maximum allowed voltage at ADC inputs.
 
 [Octave Online Workspace](http://octave-online.net/?s=UiGIQxyVGbAxEmdIPAbFHfhUSwMIRlDZiDGObgdZRVWhlxze)
