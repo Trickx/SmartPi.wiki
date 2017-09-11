@@ -3,3 +3,5 @@ sinusoidal voltage that determines a full-scale sinusoid at the
 voltage channel ADC inputs.
 
 ![](http://mathurl.com/ybccp4fw.png)
+
+[Octave Online Workspace](http://octave-online.net/?s=UiGIQxyVGbAxEmdIPAbFHfhUSwMIRlDZiDGObgdZRVWhlxze)
