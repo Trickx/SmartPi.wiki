@@ -9,7 +9,7 @@ where ![](http://mathurl.com/ybtcwos7.png) and ![](http://mathurl.com/y8jxoeth.p
 
 Register VLEVEL shall be initialized by
 
-![](http://mathurl.com/y7wpovqu.png)
+![](http://mathurl.com/y7zzu7s3.png)
 
 where ![](http://mathurl.com/ycfe29ed.png) is the nominal phase voltage of the meter.
 
