@@ -1,5 +1,5 @@
 *E = mc<sup>2</sup>*
-The full-scale voltage
+The full-scale voltage *V = mc<sub>FS</sub>*
 <math>
 <msub>
  <mi>V</mi>
