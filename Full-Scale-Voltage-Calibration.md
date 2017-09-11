@@ -23,7 +23,7 @@ and the kinetic energy.
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2+m_0c^2
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2\+m_0c^2
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=E=mc^2
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=V_{FS}=\frac{0.5\times(R_3+R_4)}{R_3\sqrt{2}}
