@@ -17,7 +17,7 @@ Based on the current transformer characteristics and the burden resistors (R1 an
 
 where:<br>
 R1 and R2 are the burden resistors.<br>
-*CT<sub>RATIO</sub>* is the current transformer input-to-output ratio,<br>
+*CT<sub>RATIO</sub>* is the current transformer input-to-output ratio, assumed to be *100A / 50mA = 2000:1*<br>
 and 0.5 V is the maximum allowed voltage at the ADC inputs.
 
 *WTHR<sub>Code</sub> = 0x1700856016 = 98792988694*
