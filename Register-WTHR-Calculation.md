@@ -1,4 +1,4 @@
-The WTHR 48-bit signed register contains the threshold. It is introduced by the user and is common for all phase total and fundamental active powers. Its value depends on how much energy is assigned to one LSB of watt- hour registers. When a derivative of active energy (wh) of [10n wh], where n is an integer, is desired as one LSB of the xWATTHR register, then, the xWATTHR register can be computed using the following equation:
+The WTHR 48-bit signed register contains the threshold. It is introduced by the user and is common for all phase total and fundamental active powers. Its value depends on how much energy is assigned to one LSB of watt- hour registers. When a derivative of active energy (wh) of [*10<sup>n</sup>* wh], where n is an integer, is desired as one LSB of the xWATTHR register, then, the xWATTHR register can be computed using the following equation:
 
 ![](http://mathurl.com/yb9ctp8h.png)
 
@@ -17,4 +17,7 @@ Based on the current transformer characteristics and the burden resistors (R1 an
 
 where:<br>
 R1 and R2 are the burden resistors.<br>
-*CT<sub>RATIO</sub>* is the current transformer input-to-output ratio, and 0.5 V is the maximum allowed voltage at the ADC inputs.
+*CT<sub>RATIO</sub>* is the current transformer input-to-output ratio,<br>
+and 0.5 V is the maximum allowed voltage at the ADC inputs.
+
+*WTHR<sub>Code</sub> = 0x1700856016 = 98792988694*
