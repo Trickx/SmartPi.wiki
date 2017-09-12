@@ -16,7 +16,7 @@ Based on the current transformer characteristics and the burden resistors (R1 an
 ![](http://mathurl.com/y77xc9eu.png)
 
 where:<br>
-R1 and R2 are the burden resistors.<br>
+R1 and R2 are the burden resistors. According to schematic, implemented via a single resistor of 7.59 Ω (E192 series ?).<br>
 *CT<sub>RATIO</sub>* is the current transformer input-to-output ratio, assumed to be *100A / 50mA = 2000:1*<br>
 and 0.5 V is the maximum allowed voltage at the ADC inputs.
 
