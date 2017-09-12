@@ -21,3 +21,5 @@ R1 and R2 are the burden resistors. According to schematic, implemented via a si
 and 0.5 V is the maximum allowed voltage at the ADC inputs.
 
 *WTHR<sub>Code</sub> = 0x1700856016 = 98792988694*
+
+[Octave Online Workspace](http://octave-online.net/?s=UiGIQxyVGbAxEmdIPAbFHfhUSwMIRlDZiDGObgdZRVWhlxze)
